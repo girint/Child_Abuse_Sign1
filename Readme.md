@@ -32,22 +32,25 @@
 ```
 아동학대감지프로젝트/
 ├── Model/
-│ ├── best03.pt             #초기 학습 모델 파라미터
-│ ├── best09.pt             #개별학습모델(손가락)
-│ ├── best13.pt             #개별학습모델(손들기)
-│ ├── best18.pt             #통합학습모델(best)
-│ ├── best19.pt             #통합학습모델(vaild지정)
+│ ├── best03.pt                   #초기 학습 모델 파라미터
+│ ├── best09.pt                   #개별학습모델(손가락)
+│ ├── best13.pt                   #개별학습모델(손들기)
+│ ├── best18.pt                   #통합학습모델(best)
+│ ├── best19.pt                   #통합학습모델(vaild지정)
 │ └── images/
-│   ├── test03.png          #학습그래프
+│   ├── test03.png                #학습그래프
 │   ├── test09.png
 │   ├── test13.png
 │   ├── test18.png
 │   └── test19.png
 │
 │
-├── Child_Abuse_Sign.py   #stramit화면구현
-├── README.md             #readme
-├── memo                  #모델별 소개
+├── Child_Abuse_Sign.py         #stramit화면구현
+├── README.md                   #readme
+├── memo                        #모델별 소개
+├── yolo8_model_training.ipynb  #yolo8 학습코드
+├── 최종그래프                  #객체별 학습율 표기 이미지
+└── 최종발표자료.pptx           #ppt발표자료료
 ```
 
 ---
